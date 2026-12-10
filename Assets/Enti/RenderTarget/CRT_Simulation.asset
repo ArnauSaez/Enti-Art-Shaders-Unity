@@ -37,7 +37,7 @@ CustomRenderTexture:
   m_Dimension: 2
   m_VolumeDepth: 1
   m_ShadowSamplingMode: 2
-  m_Material: {fileID: 2100000, guid: aa7a0d38cb6d0be49850f35b3cb34c24, type: 2}
+  m_Material: {fileID: -876546973899608171, guid: c355b22db08603b4f82c8bf0e3898885, type: 3}
   m_InitSource: 0
   m_InitMaterial: {fileID: 0}
   m_InitColor: {r: 1, g: 1, b: 1, a: 1}
